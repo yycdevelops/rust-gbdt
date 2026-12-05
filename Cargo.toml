@@ -1,0 +1,10 @@
+[package]
+name = "gbdt"
+version = "0.1.0"
+edition = "2024"
+description = "A small generic gradient-boosted regression model in Rust"
+readme = "README.md"
+exclude = ["/main", "/main.cpp"]
+
+[dependencies]
+num-traits = "0.2"
